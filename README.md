@@ -1,8 +1,8 @@
 # Solmere Skies — Air Rally
 
-[![competition](https://make.fun/api/competitions/best-flight-game-20261219-1200/badge/competition.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
-[![rank](https://make.fun/api/competitions/best-flight-game-20261219-1200/badge/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
-[![reward](https://make.fun/api/competitions/best-flight-game-20261219-1200/badge/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/gboy60134-ai/amber-coast-flight-v2/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/gboy60134-ai/amber-coast-flight-v2/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
 
 An original browser flight game built for the make.fun
 [best flight game bounty](https://make.fun/bounty/best-flight-game-20261219-1200).
