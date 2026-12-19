@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solmere Skies — Air Rally</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="800" aria-label="Solmere Skies flight game canvas"></canvas>
+
+  <section id="menu" class="panel">
+    <p class="kicker">SOLMERE AIR RALLY CLUB</p>
+    <h1>Solmere Skies</h1>
+    <p class="tagline">Thread the rings, mind your fuel, and grease the landing.
+      Three sorties, one little Kestrel, every medal earned by hand.</p>
+    <div id="mission-cards"></div>
+    <div class="controls-grid">
+      <div><kbd>&larr;</kbd><kbd>&rarr;</kbd> bank &amp; turn</div>
+      <div><kbd>&uarr;</kbd><kbd>&darr;</kbd> climb &amp; dive</div>
+      <div><kbd>W</kbd>/<kbd>S</kbd> throttle</div>
+      <div><kbd>Space</kbd> boost</div>
+      <div><kbd>C</kbd> camera</div>
+      <div><kbd>P</kbd> pause &nbsp;<kbd>R</kbd> restart &nbsp;<kbd>M</kbd> mute</div>
+    </div>
+    <p class="hint">Mouse drag also steers. Touch buttons appear on small screens.
+      Stall below 55 kt: nose down, add power, recover.</p>
+  </section>
+
+  <section id="banner" class="hidden"></section>
+
+  <section id="touch" class="hidden">
+    <div class="touch-left">
+      <button data-key="left" aria-label="Bank left">&#9664;</button>
+      <button data-key="right" aria-label="Bank right">&#9654;</button>
+    </div>
+    <div class="touch-right">
+      <button data-key="up" aria-label="Climb">&#9650;</button>
+      <button data-key="down" aria-label="Dive">&#9660;</button>
+      <button data-key="boost" aria-label="Boost">BOOST</button>
+    </div>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
